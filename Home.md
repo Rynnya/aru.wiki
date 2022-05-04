@@ -75,10 +75,10 @@ Defined as `Int32`, and can represent three values:
 Defined as `Int32`, but it's actually represents a bit array of different properties
 |Value|Description|
 |---|---|
-|1 (1 << 0)|Currently not implemented|
-|2 (1 << 1)|Currently not implemented|
-|4 (1 << 2)|Determines if score can be overwritten by total score value and not only by pp|
-|8 (1 << 4)|Determines if score can be overwritten by total score value and not only by pp|
-|16 (1 << 5)|Determines if score can be overwritten by total score value and not only by pp|
-|32 (1 << 6)|Determines if score can be overwritten by total score value and not only by pp|
-|64 (1 << 7)|Determines in which mode to show user statistics|
+|1 (1 << 0)|Currently not implemented (Will be scoreboard output type for Classic mode)|
+|2 (1 << 1)|Currently not implemented (Will be scoreboard output type for Relax mode)|
+|4 (1 << 2)|Determines if score can be overwritten by total score value and not only by pp (osu!)|
+|8 (1 << 4)|Determines if score can be overwritten by total score value and not only by pp (osu!taiko)|
+|16 (1 << 5)|Determines if score can be overwritten by total score value and not only by pp (osu!ctb)|
+|32 (1 << 6)|Determines if score can be overwritten by total score value and not only by pp (osu!mania)|
+|64 (1 << 7)|Determines in which mode to show user statistics (Classic or Relax) (Cannot be combined with Mania)|
