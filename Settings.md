@@ -114,7 +114,7 @@ PUT /v1/users/{id}/settings/status
 
 ### Path
 ```
-PUT /v1/users/{id}/settings/avatar
+POST /v1/users/{id}/settings/avatar
 DELETE /v1/users/{id}/settings/avatar
 ```
 
